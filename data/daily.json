@@ -1514,5 +1514,9 @@
   "2026-11-30": {
     "note": "Refactor utility helpers (non-breaking)",
     "ts": "2026-11-30T08:09:36.198Z"
+  },
+  "2026-12-01": {
+    "note": "Improve docs and developer notes",
+    "ts": "2026-12-01T07:24:07.791Z"
   }
 }

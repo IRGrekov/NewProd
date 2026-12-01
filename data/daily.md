@@ -379,3 +379,4 @@
 - 2026-11-28: Add test placeholder and update metadata
 - 2026-11-29: Minor styling adjustments and housekeeping
 - 2026-11-30: Refactor utility helpers (non-breaking)
+- 2026-12-01: Improve docs and developer notes
