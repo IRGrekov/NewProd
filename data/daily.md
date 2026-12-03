@@ -381,3 +381,4 @@
 - 2026-11-30: Refactor utility helpers (non-breaking)
 - 2026-12-01: Improve docs and developer notes
 - 2026-12-02: Improve docs and developer notes
+- 2026-12-03: Add test placeholder and update metadata
