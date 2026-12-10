@@ -388,3 +388,4 @@
 - 2026-12-07: Add test placeholder and update metadata
 - 2026-12-08: Add test placeholder and update metadata
 - 2026-12-09: Refactor utility helpers (non-breaking)
+- 2026-12-10: Tweak UI spacing and layout notes
